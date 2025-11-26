@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+joblib
+# Optional: required only if you enable the automatic EDA/profile feature in the app
+ydata-profiling
